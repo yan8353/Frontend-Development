@@ -18,25 +18,6 @@
 | 版本控制 | Git / GitHub |
 | 開發工具 | Visual Studio Code |
 
-## 📂 專案架構
-
-```text
-Frontend-Development/
-│
-├── public/             # 靜態資源
-├── src/                # 主要程式碼
-│   ├── assets/         # 圖片、樣式及其他資源
-│   ├── components/     # 共用元件
-│   ├── views/          # 頁面元件
-│   ├── router/         # 路由設定
-│   ├── App.vue         # 根元件
-│   └── main.js         # 程式進入點
-│
-├── package.json        # 專案依賴套件設定
-├── README.md           # 專案說明文件
-└── .gitignore          # Git 忽略檔案設定
-```
-
 ## ✨ 開發功能
 
 - RWD 響應式網頁設計
