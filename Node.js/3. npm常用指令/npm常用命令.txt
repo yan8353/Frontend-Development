@@ -1,0 +1,11 @@
+npm install xx模組 本地安裝
+
+安裝第三方命令 全局安裝 安裝到本機
+
+npm install http-server -g 啟動一個靜態伺服器
+
+npm init 初始化文件 設定完成生成package.json檔 包含項目訊息以及使用模組
+
+npm install "第三方模組" --save 讓第三方依賴包的依賴關係記錄到package.json
+
+當前資料夾執行 npm install 會直接安裝package裡記錄的所有模組

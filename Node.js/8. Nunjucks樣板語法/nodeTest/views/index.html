@@ -1,0 +1,23 @@
+{% extends "./views/layout.html" %}
+
+{% block content %}
+
+
+
+    <h1>模板語法</h1>
+    <p>{{title}}</p>
+    <ul>
+        {% for student in studenList %}
+        <li>{{student}}</li>
+        {% endfor %}
+    </ul>
+    <!-- 判斷語句 -->
+    {% if isLogin %}
+    <p>歡迎{{username}}</p>
+    {% else %}
+    <p>請登入...</p>
+    {% endif %}
+
+    {% include "./views/footer.html" %}
+
+{% endblock %}

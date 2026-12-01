@@ -1,0 +1,2 @@
+Cookie=伺服器發給客戶端的憑證
+Session=用於對應加密的Cookie

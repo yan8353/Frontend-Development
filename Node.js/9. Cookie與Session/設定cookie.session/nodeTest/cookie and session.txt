@@ -1,0 +1,5 @@
+npm install --save koa-session
+
+因版本問題改用
+
+npm install koa-session@6

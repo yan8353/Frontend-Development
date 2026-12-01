@@ -1,0 +1,7 @@
+下載node並安裝 同時安裝了npm
+
+npm是node的模組管理器
+
+cnpm 淘寶 伺服器在中國
+
+cnpm安裝 npm install -g cnpm --registry=https://registry.npm.taobao.org

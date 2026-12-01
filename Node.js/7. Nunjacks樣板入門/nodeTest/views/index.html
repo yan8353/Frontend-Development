@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 此時如還沒安裝 koa-bodyparser 處理POST資料，輸入的資料依舊會顯示在URL-->
+    <form action="/login" method="post">
+        <!-- name:定義表單提交的資料字段 -->
+        <input type="text" name="username">
+        <input type="password" name="password">
+        <input type="submit" value="登入">
+    </form>
+</body>
+</html>
