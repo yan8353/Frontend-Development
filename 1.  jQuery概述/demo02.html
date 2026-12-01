@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>    
+    <!-- jQuery版本 -->
+    <button>按鈕1</button>
+    <button>按鈕2</button>
+    <button>按鈕3</button>
+    <!-- 引入jQuery需放在<script>前 -->
+    <script src="../static/jquery-3.7.1.js"></script>
+    <script>
+        //獲取節點$("選擇器")，綁定事件
+        $("button").click(function(){
+            console.log("hello world");
+        })
+    </script>
+</body>
+</html>

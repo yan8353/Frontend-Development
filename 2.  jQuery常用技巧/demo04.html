@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 200px;
+            height: 200px;
+            border: 1px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <button>按鈕</button>
+    </div>
+    <div class="box">
+        <button>按鈕</button>
+    </div>
+    <div class="box">
+        <button>按鈕</button>
+    </div>
+    <script src="../static/jquery-3.7.1.js"></script>
+    <script>
+        // $(".box").click(function(){
+        // find("選擇器"); 獲取子級
+        //     $(this).find("button").css("background-color","red");
+        // })
+        $("button").click(function(){
+            // parent(); 獲取父級
+            $(this).parent().css("background-color","red");
+        })
+    </script>
+</body>
+</html>

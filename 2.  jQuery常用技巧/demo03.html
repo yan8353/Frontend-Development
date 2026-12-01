@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 600px;
+            height: 600px;
+        }
+        .active{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <img src="../1.  jQuery概述/images/1.webp" alt="">
+    <div class="btn-list">
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+    </div>
+    <script src="../static/jquery-3.7.1.js"></script>
+    <script>
+        let imgSrc = [
+            "../1.  jQuery概述/images/1.webp",
+            "../1.  jQuery概述/images/2.webp",
+            "../1.  jQuery概述/images/3.webp"
+        ]
+        $("button").click(function(){
+            // 獲取索引
+            let index = $(this).index();
+            // 設定屬性
+            $("img").attr("src",imgSrc[index]);
+            // 設定背景色   (通過添加class名)
+            // $(this).addClass("active");
+            // 去掉背景色
+            // $(this).removeClass("active");
+            // 切換class
+            // $(this).toggleClass("active");
+            
+            $(this).addClass("active");
+            // 獲取同級其他元素
+            $(this).siblings().removeClass("active");
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>   
+    <!-- 原版本 -->
+    <button>按鈕1</button>
+    <button>按鈕2</button>
+    <button>按鈕3</button>
+    <script>
+        //獲取節點
+        let btnList = document.querySelectorAll("button");
+        //綁定事件
+        // btn.onclick = function(){
+        //     console.log("hello world");
+        // }
+        for(let i in btnList){
+            btnList[i].onclick = function(){
+                console.log(i);
+            }
+        }
+    </script>
+</body>
+</html>

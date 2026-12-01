@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 增加與刪除的功能 -->
+    <input type="text">
+    <button>新增</button>
+    <ul class="fruit-list">
+        <li>香蕉</li>
+        <li>蘋果</li>
+        <li>橘子</li>
+    </ul>
+    <script src="../static/jquery-3.7.1.js"></script>
+    <script>
+        // $(".fruit-list li").click(function(){
+        //     $(this).remove();
+        // })
+
+        $("button").click(function(){
+            let value = $("input").val();
+            let li = $(`<li>${value}</li>`);
+            $(".fruit-list").append(li);
+        })
+
+        //將事件委託: 將子級的時間委託給父級處理
+        $(".fruit-list").on("click","li",function(){
+            $(this).remove();
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="button" value="按鈕1">
+    <input type="button" value="按鈕2">
+    <script src="../static/jquery-3.7.1.js"> </script>
+    <script>
+        // $()包裝，將DOM對象包裝成jQuery對象，之後就可以使用jQuery的方法
+        // DOM對象
+        // jQuery $()包裝
+        $("input").click(function(){
+            // DOM接口 dom.value
+            // console.log(this.value);
+           //通過$可以將dom對象轉換成jQuery對象
+           console.log($(this).val());
+        })
+
+        
+    </script>
+</body>
+</html>
