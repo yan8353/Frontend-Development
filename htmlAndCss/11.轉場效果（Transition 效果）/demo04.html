@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .menu{
+            margin-top: 100px;
+        }
+        .menu>li{
+            float: left;
+            list-style: none;
+            width: 80px;
+            height: 30px;
+            background-color: #eee;
+            overflow: hidden;
+        }
+        .show{
+            width: 80px;
+            height: 30px;
+            background-color: red;
+            text-align: center;
+            line-height: 30px;
+            transition: margin 0.5s;
+        }
+        .click{
+            width: 80px;
+            height: 30px;
+            background-color: yellow;
+            text-align: center;
+            line-height: 30px;
+            transition: margin 0.5s;
+        }
+        .menu>li:hover > .show{
+            margin-top: -30px;
+        }
+    </style>
+</head>
+<body>
+    <ul class="menu">
+        <li>
+            <p class="show">首頁</p>
+            <p class="click">首頁</p>
+        </li>
+        <li>
+            <p class="show">影片</p>
+            <p class="click">影片</p>
+        </li>
+        <li>
+            <p class="show">電影</p>
+            <p class="click">電影</p>
+        </li>
+    </ul>
+</body>
+</html>

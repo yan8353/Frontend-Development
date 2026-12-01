@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.clear::before,.clear::after{
+    content: "";
+    display: block;
+    clear:both;
+}
+.list .pic img{
+    width: 200px;
+    height: 200px;
+}
+.pic{
+    width: 200px;
+    float: left;
+}
+.title{
+    width: 300px;
+    float: left;
+}
+.title a{
+    display: block;
+    width: 80px;
+    height: 30px;
+    background-color: blue;
+    color:white;
+    /* 清除字體的底線 */
+    text-decoration: none; 
+    line-height: 30px;
+    text-align: center;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .fruits{
+            border: 1px solid red;
+            width: 800px;
+            margin: 0 auto;
+            padding-left: 30px;
+            box-sizing: border-box;
+            padding-top: 20px;
+        }
+        .sports{
+            border: 1px solid blue;
+            width: 800px;
+            margin: 0 auto;
+            margin-top: 50px;
+            padding-left: 30px;
+            box-sizing: border-box;
+            padding-top: 20px;
+        }
+        .fruits ul, .sports ul{
+            /* 將列表的原點設定在內部 */
+            list-style: inside;
+        }
+    </style>
+</head>
+<body>
+    <div class="fruits">
+        <h3>水果列表</h3>
+        <ul>
+            <li>香蕉</li>
+            <li>蘋果</li>
+            <li>橘子</li>
+        </ul>
+    </div>
+
+    <div class="sports">
+        <h3>水果列表</h3>
+        <ul>
+            <li>籃球</li>
+            <li>足球</li>
+            <li>羽毛球</li>
+        </ul>
+    </div>
+</body>
+</html>

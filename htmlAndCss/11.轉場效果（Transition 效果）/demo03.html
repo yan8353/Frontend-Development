@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        li{
+            list-style: none;
+        }
+        .menu>li{
+            float: left;
+            border: 1px solid red;
+            height: 30px;
+        }
+        .sub-menu>li{
+            height: 0px;
+            overflow: hidden;
+            background-color: blue;
+            transition: height 0.5s;
+            color: #fff;
+        }
+        .menu>li:hover > .sub-menu > li{
+            height: 30px;
+        }
+    </style>
+</head>
+<body>
+    
+    <ul class="menu">
+        <li>四大奇書
+            <ul class="sub-menu">
+                <li>水滸傳</li>
+                <li>三國演義</li>
+                <li>金瓶梅</li>
+                <li>西遊記</li>
+            </ul>
+        </li>
+        <li>歐洲名著
+            <ul class="sub-menu">
+                <li>荷馬史詩</li>
+                <li>神曲</li>
+                <li>浮士德</li>
+                <li>哈姆雷特</li>
+            </ul>
+        </li>
+        <li>格林童話
+            <ul class="sub-menu">
+                <li>小紅帽</li>
+                <li>白雪公主</li>
+                <li>灰姑娘</li>
+                <li>美女與野獸</li>
+            </ul>
+        </li>
+    </ul>
+</body>
+</html>

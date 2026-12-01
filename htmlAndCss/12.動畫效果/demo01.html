@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* keyframe定義一個動畫 */
+        @keyframes anim{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+            /* 0%{
+                transform: rotate(0deg);
+            }
+            20%{
+                width: 200px;
+                height: 200px;
+                transform: rotate(360deg);
+            }
+            40%{
+                background-color: yellow;
+                width: 300px;
+                height: 300px;                
+            }
+            100%{
+                width: 100px;
+                height: 100px;
+            } */
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            margin:100px auto;
+            animation: anim 2s linear;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

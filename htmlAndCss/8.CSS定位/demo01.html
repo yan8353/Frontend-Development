@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 2000px;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            border: 1px solid white;
+        }
+        .pos{
+            /* 絕對定位:脫離文檔流 ; 默認參照物為瀏覽視窗左上角 */
+            /* position: absolute; */
+            /* 相對定位:不脫離文檔流:display ; 默認參照物為此元素原位置; */
+            /* position: relative; */
+            /* 固定定位:脫離文檔流 ; 默認參照物為瀏覽器視窗位置*/
+            position: fixed;
+            top: 50px;
+            left: 80px;
+            /* z-index:設定z軸，值為整數，數值大則顯示最上層 */
+            z-index: 999;
+        }
+        .pos-ad{
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">1</div>
+    <div class="box pos">2</div>
+    <div class="box pos-ad">3</div>
+</body>
+</html>
